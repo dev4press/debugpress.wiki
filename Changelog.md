@@ -1,3 +1,17 @@
+## 1.4 (2020.11.03)
+* Edit: improvements to the way HTTP panel displays logged data
+* Fix: HTTP panel shows duplicated content type entry
+* Fix: HTTP panel attempts to display data that doesn't exist
+* Fix: Error log loading fails due to file offset calculation
+* Fix: Problem with returning error log via AJAX method
+
+## 1.3.2 (2020.10.03)
+* New: link to plugin Tools (Info) page added to Debugger popup footer
+* Edit: improvements to documentation for pretty print functions
+* Edit: renamed existing System class to Server for potential file name conflict
+* Fix: debuglog tab doesn't scroll to the end of the list after the list is loaded
+* Fix: test for Pear presence can throw warnings on some hosts
+
 ## 1.3.1 (2020.10.01)
 * Edit: minor changes to the main plugin class
 * Fix: one constant was not defined
